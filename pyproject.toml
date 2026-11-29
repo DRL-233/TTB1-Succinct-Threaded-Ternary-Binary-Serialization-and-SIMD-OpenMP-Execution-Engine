@@ -3,13 +3,27 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ttb2"
-version = "0.2.0"
-description = "TTB2: Cycloidal Hub-Entangled Succinct Ternary Serialization & SIMD/OpenMP Execution Engine"
+name = "ttb1-engine"
+version = "1.0.0"
+description = "TTB1 Succinct Threaded Ternary-Binary Serialization & SIMD/OpenMP Execution Engine"
 readme = "README.md"
-requires-python = ">=3.8"
-license = {text = "MIT"}
-authors = [{name = "Matthias Asare-Darko"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24"]
+license = { text = "MIT" }
+authors = [
+    { name = "Matthias Asare-Darko", email = "drl@darkonresearch.org" }
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
 
-[tool.setuptools]
-packages = ["ttb2"]
+[project.urls]
+Homepage = "https://github.com/DRL-233/TTB1-Succinct-Threaded-Ternary-Binary-Serialization-and-SIMD-OpenMP-Execution-Engine"
+Repository = "https://github.com/DRL-233/TTB1-Succinct-Threaded-Ternary-Binary-Serialization-and-SIMD-OpenMP-Execution-Engine"
+
+[tool.setuptools.packages.find]
+include = ["ttb2*"]
